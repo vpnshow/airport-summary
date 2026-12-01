@@ -52,6 +52,7 @@
 | [宇宙云(YuZhou)](#yuzhou-airport-review) | [前往官网](https://eoht.net/serve/airport/yuzhou) | <a href="https://eoht.net/serve/airport/yuzhou" aria-label="查看宇宙云完整详情">前往详情</a> | **¥8 · 60GB/月** | ❌ | ✅ |
 | <a href="#1fly-airport-review">一翻云(1fly)</a> | [前往官网](https://eoht.net/serve/airport/1fly) | <a href="https://eoht.net/serve/airport/1fly" aria-label="查看一翻云完整详情">前往详情</a> | **约¥8.17 · 60GB/月** | ❌ | ✅ |
 | [边缘节点(EdgeNova)](#edgenova-airport-review) | [前往官网](https://eoht.net/serve/airport/edgenova) | <a href="https://eoht.net/serve/airport/edgenova" aria-label="查看边缘节点完整详情">前往详情</a> | **约¥8.17 · 45GB/月** | ✅ | ✅ |
+| [灵猫网络(SpiritCat)](#spiritcat-airport-review) | [前往官网](https://eoht.net/serve/airport/spiritcat) | <a href="https://eoht.net/serve/airport/spiritcat" aria-label="查看灵猫网络完整详情">前往详情</a> | **约¥7.08 · 45GB/月** | ❌ | ✅ |
 | [快狸(KuaiLi)](#kuaili-airport-review) | [前往官网](https://eoht.net/serve/airport/kuaili) | <a href="https://eoht.net/serve/airport/kuaili" aria-label="查看快狸完整详情">前往详情</a> | **¥10 · 30GB/月** | ❌ | ✅ |
 | [暮光网络(TwiLight)](#twilight-airport-review) | [前往官网](https://eoht.net/serve/airport/twilight) | <a href="https://eoht.net/serve/airport/twilight" aria-label="查看暮光网络完整详情">前往详情</a> | **约¥9.08 · 70GB/月** | ✅ | ✅ |
 | [微风网络(Breeze)](#breeze-airport-review) | [前往官网](https://eoht.net/serve/airport/breeze) | <a href="https://eoht.net/serve/airport/breeze" aria-label="查看微风网络完整详情">前往详情</a> | **约¥11.42 · 100GB/月** | ✅ | ✅ |
@@ -67,7 +68,6 @@
 | <a href="#9yun-airport-review">九云机场(9Yun)</a> | [前往官网](https://eoht.net/serve/airport/9yun) | <a href="https://eoht.net/serve/airport/9yun" aria-label="查看九云机场完整详情">前往详情</a> | **约¥5.67 · 200GB/月** | ✅ | ✅ |
 | [宝云(BaoYun)](#baoyun-airport-review) | [前往官网](https://eoht.net/serve/airport/baoyun) | <a href="https://eoht.net/serve/airport/baoyun" aria-label="查看宝云完整详情">前往详情</a> | **¥4 · 200GB/月** | ✅ | ✅ |
 | [有一说一(U1S1)](#u1s1-airport-review) | [前往官网](https://eoht.net/serve/airport/u1s1) | <a href="https://eoht.net/serve/airport/u1s1" aria-label="查看有一说一完整详情">前往详情</a> | **¥8 · 60GB/月** | ❌ | ✅ |
-| [灵猫网络(SpiritCat)](#spiritcat-airport-review) | [前往官网](https://eoht.net/serve/airport/spiritcat) | <a href="https://eoht.net/serve/airport/spiritcat" aria-label="查看灵猫网络完整详情">前往详情</a> | **约¥7.08 · 45GB/月** | ❌ | ✅ |
 | [云图机场(YunTu)](#yuntu-airport-review) | [前往官网](https://eoht.net/serve/airport/yuntu) | <a href="https://eoht.net/serve/airport/yuntu" aria-label="查看云图机场完整详情">前往详情</a> | **¥20 · 150GB/月** | ✅ | ✅ |
 | [榴莲云(LiuLianYun)](#liulianyun-airport-review) | [前往官网](https://eoht.net/serve/airport/liulianyun) | <a href="https://eoht.net/serve/airport/liulianyun" aria-label="查看榴莲云完整详情">前往详情</a> | **¥8 · 60GB/月** | ❌ | ✅ |
 | [杏花云(XingHua)](#xinghua-airport-review) | [前往官网](https://eoht.net/serve/airport/xinghua) | <a href="https://eoht.net/serve/airport/xinghua" aria-label="查看杏花云完整详情">前往详情</a> | **¥1 · 50GB/月** | ❌ | ✅ |
@@ -423,6 +423,28 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 | **永久不限时 450GB** | **450GB** | **¥399** | ¥359.10 | [立即购买](https://eoht.net/serve/airport/edgenova) |
 
 [独立仓库 EdgeNova](https://github.com/vpnshow/EdgeNova)
+
+---
+
+<a id="灵猫网络-spiritcat-机场服务评测"></a>
+
+<a id="spiritcat-airport-review"></a>
+
+### 灵猫网络(SpiritCat)
+
+<a href="https://eoht.net/serve/airport/spiritcat" target="_blank" rel="sponsored noreferrer" aria-label="访问灵猫网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/spiritcat) · **最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：❌
+
+[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-spiritcat)
+
+灵猫网络提供 **6 Gbps 带宽**，采用 IPLC 专线与 VLESS 协议，支持通用订阅和 1 倍率计费，提供年付小包及按月重置的常规套餐。
+
+| 套餐类型 | 流量/月 | 月付 | 季付 | 年付 | 套餐购买 |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **年付小包** | **45GB** | — | — | ¥85 | [立即购买](https://eoht.net/serve/airport/spiritcat) |
+| **Small** | **150GB** | ¥25 | ¥65 | ¥195 | [立即购买](https://eoht.net/serve/airport/spiritcat) |
+| **Big** | **300GB** | ¥45 | ¥125 | ¥295 | [立即购买](https://eoht.net/serve/airport/spiritcat) |
+
+[独立仓库 SpiritCat](https://github.com/vpnshow/SpiritCat)
 
 ---
 
@@ -852,28 +874,6 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 | **定制包** | **¥600** | 按需定制，咨询客服确认 | 个人及企业、跨境电商、TikTok 运营、海外直播 | [咨询定制](https://eoht.net/serve/airport/u1s1) |
 
 [独立仓库 U1S1](https://github.com/vpnshow/U1S1)
-
----
-
-<a id="灵猫网络-spiritcat-机场服务评测"></a>
-
-<a id="spiritcat-airport-review"></a>
-
-### 灵猫网络(SpiritCat)
-
-<a href="https://eoht.net/serve/airport/spiritcat" target="_blank" rel="sponsored noreferrer" aria-label="访问灵猫网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/spiritcat) · **最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：❌
-
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-spiritcat)
-
-灵猫网络提供 **6 Gbps 带宽**，采用 IPLC 专线与 VLESS 协议，支持通用订阅和 1 倍率计费，提供年付小包及按月重置的常规套餐。
-
-| 套餐类型 | 流量/月 | 月付 | 季付 | 年付 | 套餐购买 |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| **年付小包** | **45GB** | — | — | ¥85 | [立即购买](https://eoht.net/serve/airport/spiritcat) |
-| **Small** | **150GB** | ¥25 | ¥65 | ¥195 | [立即购买](https://eoht.net/serve/airport/spiritcat) |
-| **Big** | **300GB** | ¥45 | ¥125 | ¥295 | [立即购买](https://eoht.net/serve/airport/spiritcat) |
-
-[独立仓库 SpiritCat](https://github.com/vpnshow/SpiritCat)
 
 ---
 
