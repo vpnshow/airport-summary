@@ -2,15 +2,15 @@
 
 <a id="vpn-airport-recommendation-guide"></a>
 
-# 2026年推荐机场翻墙VPN评测与科学上网指南：便宜好用的机场推荐排行榜（长期更新，欢迎推荐）
+# 2026年推荐机场翻墙VPN评测与科学上网指南：便宜好用的机场推荐排行榜
 
 本页汇总机场的**年付折算价、每月流量、不限时套餐、订阅支持与套餐表格**，帮助按预算和使用需求筛选方案。下方按机场列出一句简介与套餐价格，优惠条件、详细线路和测速记录可进入对应详情页查看。
 
 价格低不等于性价比高，线路标签也不代表实际质量；价格、优惠和节点状态可能调整，请以对应详情页和结算页为准。
 
-也欢迎推荐具有公开信息、可核对套餐和服务说明的机场方案。
+本页长期更新，欢迎推荐有公开套餐价格和服务说明的机场。
 
-[查看机场优惠码汇总](https://github.com/vpnshow/airport-coupons) · [按卡片浏览机场](https://github.com/vpnshow/airport-cards)
+[机场套餐对比表](#vpn-airport-plan-comparison) · [查看机场优惠码汇总](https://github.com/vpnshow/airport-coupons) · [按卡片浏览机场](https://github.com/vpnshow/airport-cards) · [线路选择指南](https://eoht.net/serve/routes/selection)
 
 > [!TIP]
 > **先按需求快速筛选**
@@ -21,7 +21,6 @@
 > - **Netflix、YouTube 等流媒体**：[按观影需求选择](#streaming-vpn-airports)。
 > - **专用客户端或通用订阅**：[核对客户端与订阅方式](#custom-client-and-subscription-airports)。
 > - **远程办公与大流量**：[比较晚高峰与高流量方案](#work-and-high-traffic-vpn-airports)。
-> - **查看完整比较**：[机场套餐对比表](#vpn-airport-plan-comparison) · [线路选择指南](https://eoht.net/serve/routes/selection)。
 >
 
 <a id="机场套餐快速对比"></a>
@@ -77,7 +76,7 @@
 | [SSLAR](#sslar-airport-review) | [前往官网](https://eoht.net/serve/airport/sslar) | <a href="https://eoht.net/serve/airport/sslar" aria-label="查看 SSLAR 完整详情">前往详情</a> | **约¥13.58 · 100GB/月** | ❌ | ✅ |
 | [唯兔云(WeiTuYun)](#weitu-airport-review) | [前往官网](https://eoht.net/serve/airport/weitu) | <a href="https://eoht.net/serve/airport/weitu" aria-label="查看唯兔云完整详情">前往详情</a> | **约¥6.66 · 45GB/月** | ✅ | ✅ |
 | [全球云(QuanQiuYun)](#quanqiuyun-airport-review) | [前往官网](https://eoht.net/serve/airport/quanqiuyun) | <a href="https://eoht.net/serve/airport/quanqiuyun" aria-label="查看全球云完整详情">前往详情</a> | **¥8.25 · 59GB/月** | ✅ | ✅ |
-| [Echo](#echo-airport-review) | [前往官网](https://eoht.net/serve/airport/echo) | <a href="https://eoht.net/serve/airport/echo" aria-label="查看 Echo 完整详情">前往详情</a> | **¥8 · 80GB/月** | ❌ | ✅ |
+| [Echo](#echo-airport-review) | [前往官网](https://eoht.net/serve/airport/echo) | <a href="https://eoht.net/serve/airport/echo" aria-label="查看 Echo 完整详情">前往详情</a> | **约¥13.58 · 80GB/月** | ❌ | ✅ |
 | [可信云(KeXin)](#kexin-airport-review) | [前往官网](https://eoht.net/serve/airport/kexin) | <a href="https://eoht.net/serve/airport/kexin" aria-label="查看可信云完整详情">前往详情</a> | **¥8 · 60GB/月** | ❌ | ✅ |
 | [鲤云(LiYun)](#liyun-airport-review) | [前往官网](https://eoht.net/serve/airport/liyun) | <a href="https://eoht.net/serve/airport/liyun" aria-label="查看鲤云完整详情">前往详情</a> | **¥7 · 64GB/月** | ✅ | ✅ |
 | [锦云(JinYun)](#jinyun-airport-review) | [前往官网](https://eoht.net/serve/airport/jinyun) | <a href="https://eoht.net/serve/airport/jinyun" aria-label="查看锦云完整详情">前往详情</a> | **¥6 · 64GB/月** | ✅ | ✅ |
@@ -178,7 +177,7 @@
 
 ## 机场特点与套餐概览
 
-以下按“一句简介 + 套餐表格”列出各机场，线路与服务特点按详情页资料整理；优惠条件、使用限制及测速记录可通过标题下的“完整评测”入口查看。
+以下按“一句简介 + 套餐表格”列出各机场。标题下的“完整评测”可查看线路、使用限制和测速记录，“机场优惠”可查看对应优惠码及适用条件。
 
 标题下的“最低月付”为套餐表所列月付标价及对应流量，首购、试用、限时活动和流量倍率限制另行注明；不将年付折算价当作月付价。按量包为一次购买的总流量，有效期单独标注。
 
@@ -190,9 +189,9 @@
 
 ### 星岛梦(StarDream)
 
-<a href="https://eoht.net/serve/airport/xdm" target="_blank" rel="sponsored noreferrer" aria-label="访问星岛梦官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/xdm) · **最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/xdm" target="_blank" rel="sponsored noreferrer" aria-label="访问星岛梦官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/xdm) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-xdm)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-xdm)
+**最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
 
 星岛梦提供 **6 Gbps 带宽**、直连与 IPLC 线路，支持主流代理客户端，套餐涵盖按月流量和不限时流量包。
 
@@ -218,9 +217,9 @@
 
 ### 闪电鼠(ShanDian)
 
-<a href="https://eoht.net/serve/airport/shandian" target="_blank" rel="sponsored noreferrer" aria-label="访问闪电鼠官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/shandian) · **最低月付：¥22 · 120GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/shandian" target="_blank" rel="sponsored noreferrer" aria-label="访问闪电鼠官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/shandian) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-shandian)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-shandian)
+**最低月付：¥22 · 120GB/月** · 通用订阅：✅ · 按量包：❌
 
 闪电鼠采用 VLESS 协议，年付小包标注 IPLC、常规套餐标注 IEPL，提供自研客户端，第三方订阅导入需联系客服。
 
@@ -239,9 +238,9 @@
 
 ### 云界线(YunJieXian)
 
-<a href="https://eoht.net/serve/airport/yunjiexian" target="_blank" rel="sponsored noreferrer" aria-label="访问云界线官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yunjiexian) · **最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/yunjiexian" target="_blank" rel="sponsored noreferrer" aria-label="访问云界线官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yunjiexian) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yunjiexian)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yunjiexian)
+**最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
 
 云界线支持通用订阅，提供按月重置套餐与不限时流量包，年付小包标注 IPLC 专线和 1 倍率计费。
 
@@ -269,9 +268,9 @@
 
 ### 神行云(ShenXingYun)
 
-<a href="https://eoht.net/serve/airport/shenxing" target="_blank" rel="sponsored noreferrer" aria-label="访问神行云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/shenxing) · **最低月付：¥23 · 120GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/shenxing" target="_blank" rel="sponsored noreferrer" aria-label="访问神行云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/shenxing) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-shenxing)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-shenxing)
+**最低月付：¥23 · 120GB/月** · 通用订阅：✅ · 按量包：❌
 
 神行云采用 VLESS 协议，常规套餐标注 IPLC、年付特惠版标注 IEPL，提供自研客户端，通用订阅需联系客服获取。
 
@@ -292,9 +291,9 @@
 
 ### Sogo云
 
-<a href="https://eoht.net/serve/airport/sogo" target="_blank" rel="sponsored noreferrer" aria-label="访问Sogo云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/sogo) · **最低月付：¥25 · 120GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/sogo" target="_blank" rel="sponsored noreferrer" aria-label="访问Sogo云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/sogo) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-sogo)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-sogo)
+**最低月付：¥25 · 120GB/月** · 通用订阅：✅ · 按量包：✅
 
 Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅，支持周期套餐及不限时流量包。
 
@@ -323,9 +322,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 二猫云(2mao)
 
-<a href="https://eoht.net/serve/airport/2mao" target="_blank" rel="sponsored noreferrer" aria-label="访问二猫云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/2mao) · **最低月付：¥13 · 60GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/2mao" target="_blank" rel="sponsored noreferrer" aria-label="访问二猫云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/2mao) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-2mao)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-2mao)
+**最低月付：¥13 · 60GB/月** · 通用订阅：✅ · 按量包：❌
 
 二猫云主打 IEPL 线路与原生 IP，兼容主流代理客户端，提供月付、年付小包及多档月度流量套餐。
 
@@ -348,9 +347,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 宇宙云(YuZhou)
 
-<a href="https://eoht.net/serve/airport/yuzhou" target="_blank" rel="sponsored noreferrer" aria-label="访问宇宙云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yuzhou) · **最低月付：¥12.5 · 50GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/yuzhou" target="_blank" rel="sponsored noreferrer" aria-label="访问宇宙云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yuzhou) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yuzhou)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yuzhou)
+**最低月付：¥12.5 · 50GB/月** · 通用订阅：✅ · 按量包：❌
 
 宇宙云提供直连与 IPLC 线路，订阅兼容主流代理客户端，套餐包括月付、年付小包和多档月度流量方案。
 
@@ -373,9 +372,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 一翻云(1fly)
 
-<a href="https://eoht.net/serve/airport/1fly" target="_blank" rel="sponsored noreferrer" aria-label="访问一翻云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/1fly) · **最低月付：¥20 · 150GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/1fly" target="_blank" rel="sponsored noreferrer" aria-label="访问一翻云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/1fly) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-1fly)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-1fly)
+**最低月付：¥20 · 150GB/月** · 通用订阅：✅ · 按量包：❌
 
 一翻云提供专线节点、自研客户端与通用订阅，套餐从轻量年付版覆盖至每月 1.2TB 的大流量方案。
 
@@ -397,9 +396,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 边缘节点(EdgeNova)
 
-<a href="https://eoht.net/serve/airport/edgenova" target="_blank" rel="sponsored noreferrer" aria-label="访问边缘节点官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/edgenova) · **最低月付：¥15 · 50GB/月** · 通用订阅：✅ · 按量包：✅ · 限时体验套餐，不参与专属优惠
+<a href="https://eoht.net/serve/airport/edgenova" target="_blank" rel="sponsored noreferrer" aria-label="访问边缘节点官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/edgenova) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-edgenova)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-edgenova)
+**最低月付：¥15 · 50GB/月** · 通用订阅：✅ · 按量包：✅ · 限时体验套餐，不参与专属优惠
 
 边缘节点提供 **6 Gbps 带宽**，采用 IPLC 专线，套餐统一 1 倍率且不限设备数量，提供周期套餐与支持付费重置的不限时流量包。
 
@@ -432,9 +431,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 灵猫网络(SpiritCat)
 
-<a href="https://eoht.net/serve/airport/spiritcat" target="_blank" rel="sponsored noreferrer" aria-label="访问灵猫网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/spiritcat) · **最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/spiritcat" target="_blank" rel="sponsored noreferrer" aria-label="访问灵猫网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/spiritcat) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-spiritcat)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-spiritcat)
+**最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
 
 灵猫网络提供 **6 Gbps 带宽**，采用 IPLC 专线与 VLESS 协议，支持通用订阅和 1 倍率计费，可选年付小包、常规周期套餐或 100GB、267GB 两档不限时流量包。
 
@@ -463,9 +462,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 快狸(KuaiLi)
 
-<a href="https://eoht.net/serve/airport/kuaili" target="_blank" rel="sponsored noreferrer" aria-label="访问快狸官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/kuaili) · **最低月付：¥15 · 50GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/kuaili" target="_blank" rel="sponsored noreferrer" aria-label="访问快狸官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/kuaili) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-kuaili)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-kuaili)
+**最低月付：¥15 · 50GB/月** · 通用订阅：✅ · 按量包：❌
 
 快狸支持主流代理客户端，套餐涵盖轻量月付、年付小包及每月 100GB 至 1TB 的多档流量方案。
 
@@ -486,9 +485,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 暮光网络(TwiLight)
 
-<a href="https://eoht.net/serve/airport/twilight" target="_blank" rel="sponsored noreferrer" aria-label="访问暮光网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/twilight) · **最低月付：¥20 · 120GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/twilight" target="_blank" rel="sponsored noreferrer" aria-label="访问暮光网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/twilight) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-twilight)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-twilight)
+**最低月付：¥20 · 120GB/月** · 通用订阅：✅ · 按量包：✅
 
 暮光网络支持 VLESS、Shadowsocks 与通用订阅，套餐标注 BGP 智能路由和专线出口，另有不限时流量包及独享定制节点。
 
@@ -522,9 +521,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 微风网络(Breeze)
 
-<a href="https://eoht.net/serve/airport/breeze" target="_blank" rel="sponsored noreferrer" aria-label="访问微风网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/breeze) · **最低月付：¥27 · 200GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/breeze" target="_blank" rel="sponsored noreferrer" aria-label="访问微风网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/breeze) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-breeze)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-breeze)
+**最低月付：¥27 · 200GB/月** · 通用订阅：✅ · 按量包：✅
 
 微风网络提供 **6 Gbps 带宽**，采用三网优化入口与 IPLC 专线，支持通用订阅，提供周期套餐及不限时流量包，不限制设备同时接入。
 
@@ -550,9 +549,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 飞猫云(FlyCat)
 
-<a href="https://eoht.net/serve/airport/flycat" target="_blank" rel="sponsored noreferrer" aria-label="访问飞猫云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/flycat) · **最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/flycat" target="_blank" rel="sponsored noreferrer" aria-label="访问飞猫云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/flycat) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-flycat)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-flycat)
+**最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
 
 飞猫云提供 **2.5 Gbps 带宽**，主打 IEPL 专线，提供自研客户端和通用订阅，套餐涵盖年付小包、周期套餐、不限时流量包及专属定制。
 
@@ -586,9 +585,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 光速云(LightSpeed)
 
-<a href="https://eoht.net/serve/airport/lightspeed" target="_blank" rel="sponsored noreferrer" aria-label="访问光速云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/lightspeed) · **最低月付：¥17 · 110GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/lightspeed" target="_blank" rel="sponsored noreferrer" aria-label="访问光速云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/lightspeed) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-lightspeed)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-lightspeed)
+**最低月付：¥17 · 110GB/月** · 通用订阅：✅ · 按量包：✅
 
 光速云采用隧道中转与专线，订阅可导入主流代理客户端，提供轻量年付、多档月度套餐及 1TB 不限时流量包。
 
@@ -614,9 +613,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 速界(SuJie)
 
-<a href="https://eoht.net/serve/airport/sujie" target="_blank" rel="sponsored noreferrer" aria-label="访问速界官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/sujie) · **最低月付：¥15 · 50GB/月** · 通用订阅：✅ · 按量包：❌ · 单月试用套餐
+<a href="https://eoht.net/serve/airport/sujie" target="_blank" rel="sponsored noreferrer" aria-label="访问速界官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/sujie) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-sujie)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-sujie)
+**最低月付：¥15 · 50GB/月** · 通用订阅：✅ · 按量包：❌ · 单月试用套餐
 
 速界提供 **2.5 Gbps 带宽**，主打端到端 IEPL 专线，兼容主流代理客户端，套餐包括单月试用、年付体验包及多档月度流量方案。
 
@@ -639,9 +638,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 可达(KeDa)
 
-<a href="https://eoht.net/serve/airport/keda" target="_blank" rel="sponsored noreferrer" aria-label="访问可达官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/keda) · **最低月付：¥15 · 100GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/keda" target="_blank" rel="sponsored noreferrer" aria-label="访问可达官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/keda) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-keda)
 
-暂未收录优惠码。
+**最低月付：¥15 · 100GB/月** · 通用订阅：✅ · 按量包：❌ · 暂未收录优惠码
 
 可达提供 **2.5 Gbps 带宽**，采用 SD-WAN 网络架构并支持主流代理客户端，提供每月 100GB、200GB 和 300GB 三档流量套餐。
 
@@ -661,9 +660,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 飞为(Firefly)
 
-<a href="https://eoht.net/serve/airport/firefly" target="_blank" rel="sponsored noreferrer" aria-label="访问飞为官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/firefly) · **最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/firefly" target="_blank" rel="sponsored noreferrer" aria-label="访问飞为官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/firefly) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-firefly)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-firefly)
+**最低月付：¥25 · 150GB/月** · 通用订阅：✅ · 按量包：✅
 
 飞为提供 **6 Gbps 带宽**，主打 IPLC 专线与 VLESS 协议，提供年付小包、周期套餐、不限时流量包及企业定制方案。
 
@@ -689,9 +688,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 闪跃(FlashLeap)
 
-<a href="https://eoht.net/serve/airport/flashleap" target="_blank" rel="sponsored noreferrer" aria-label="访问闪跃官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/flashleap) · **最低月付：¥24 · 150GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/flashleap" target="_blank" rel="sponsored noreferrer" aria-label="访问闪跃官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/flashleap) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-flashleap)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-flashleap)
+**最低月付：¥24 · 150GB/月** · 通用订阅：✅ · 按量包：❌
 
 闪跃提供 **6 Gbps 带宽**，采用 IPLC 线路，提供定制客户端与通用订阅，所有套餐标注 1 倍率，涵盖轻量年付和多档月度流量。
 
@@ -713,9 +712,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 无忧链接(WuYou)
 
-<a href="https://eoht.net/serve/airport/wuyou" target="_blank" rel="sponsored noreferrer" aria-label="访问无忧链接官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/wuyou) · **最低月付：¥19 · 100GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/wuyou" target="_blank" rel="sponsored noreferrer" aria-label="访问无忧链接官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/wuyou) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-wuyou)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-wuyou)
+**最低月付：¥19 · 100GB/月** · 通用订阅：✅ · 按量包：✅
 
 无忧链接提供 **6 Gbps 带宽**，采用 IPLC 专线与 VLESS 协议，兼容支持该协议的主流客户端，提供月度套餐、年付小包及不限时流量包。
 
@@ -738,9 +737,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 隐形人(YinXingRen)
 
-<a href="https://eoht.net/serve/airport/yinxingren" target="_blank" rel="sponsored noreferrer" aria-label="访问隐形人官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yinxingren) · **最低月付：¥24 · 144GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/yinxingren" target="_blank" rel="sponsored noreferrer" aria-label="访问隐形人官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yinxingren) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yinxingren)
 
-暂未收录优惠码。
+**最低月付：¥24 · 144GB/月** · 通用订阅：✅ · 按量包：❌ · 暂未收录优惠码
 
 隐形人采用 VLESS 协议与纯专线架构，提供轻量年付、常规周期和定制套餐，通用订阅需联系客服获取。
 
@@ -763,9 +762,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 梯子云(LadderCloud)
 
-<a href="https://eoht.net/serve/airport/laddercloud" target="_blank" rel="sponsored noreferrer" aria-label="访问梯子云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/laddercloud) · **最低月付：¥25 · 125GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/laddercloud" target="_blank" rel="sponsored noreferrer" aria-label="访问梯子云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/laddercloud) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-laddercloud)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-laddercloud)
+**最低月付：¥25 · 125GB/月** · 通用订阅：✅ · 按量包：❌
 
 梯子云采用 IEPL 专线与 VLESS 协议，提供自研客户端和通用订阅，套餐覆盖年付轻量、常规周期及私人定制方案。
 
@@ -788,9 +787,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 九云机场(9Yun)
 
-<a href="https://eoht.net/serve/airport/9yun" target="_blank" rel="sponsored noreferrer" aria-label="访问九云机场官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/9yun) · **最低月付：¥6 · 150GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/9yun" target="_blank" rel="sponsored noreferrer" aria-label="访问九云机场官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/9yun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-9yun)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-9yun)
+**最低月付：¥6 · 150GB/月** · 通用订阅：✅ · 按量包：✅
 
 九云采用海外中转与 VLESS 协议，提供周期套餐、365 天总流量包和不限时流量包，其中 365 天流量包购买后会覆盖当前套餐。
 
@@ -829,9 +828,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 宝云(BaoYun)
 
-<a href="https://eoht.net/serve/airport/baoyun" target="_blank" rel="sponsored noreferrer" aria-label="访问宝云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/baoyun) · **最低月付：¥4 · 200GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/baoyun" target="_blank" rel="sponsored noreferrer" aria-label="访问宝云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/baoyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-baoyun)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-baoyun)
+**最低月付：¥4 · 200GB/月** · 通用订阅：✅ · 按量包：✅
 
 宝云提供海外与中转节点及通用订阅，周期套餐按月分配流量，另有 200GB 至 1000GB 的不限时流量包。
 
@@ -862,9 +861,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 有一说一(U1S1)
 
-<a href="https://eoht.net/serve/airport/u1s1" target="_blank" rel="sponsored noreferrer" aria-label="访问有一说一官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/u1s1) · **最低月付：¥20 · 120GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/u1s1" target="_blank" rel="sponsored noreferrer" aria-label="访问有一说一官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/u1s1) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-u1s1)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-u1s1)
+**最低月付：¥20 · 120GB/月** · 通用订阅：✅ · 按量包：❌
 
 有一说一采用 BGP 三网优化、IEPL 专线出口与 SS 协议，支持通用订阅和不限设备连接，另可咨询个人及企业定制。
 
@@ -890,9 +889,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 云图机场(YunTu)
 
-<a href="https://eoht.net/serve/airport/yuntu" target="_blank" rel="sponsored noreferrer" aria-label="访问云图机场官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yuntu) · **最低月付：¥20 · 150GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/yuntu" target="_blank" rel="sponsored noreferrer" aria-label="访问云图机场官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yuntu) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yuntu)
 
-暂未收录优惠码。
+**最低月付：¥20 · 150GB/月** · 通用订阅：✅ · 按量包：✅ · 暂未收录优惠码
 
 云图机场主打专线与三网优化，支持通用订阅，周期套餐和不限时流量包均按 1 倍率计费，最多 5 台设备同时在线。
 
@@ -919,9 +918,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 榴莲云(LiuLianYun)
 
-<a href="https://eoht.net/serve/airport/liulianyun" target="_blank" rel="sponsored noreferrer" aria-label="访问榴莲云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/liulianyun) · **最低月付：¥24 · 140GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/liulianyun" target="_blank" rel="sponsored noreferrer" aria-label="访问榴莲云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/liulianyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-liulianyun)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-liulianyun)
+**最低月付：¥24 · 140GB/月** · 通用订阅：✅ · 按量包：❌
 
 榴莲云提供通用订阅和五档周期套餐，年付特惠版标注 IPLC 专线、原生 IP 与 1 倍率，暂无不限时流量包。
 
@@ -941,9 +940,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 杏花云(XingHua)
 
-<a href="https://eoht.net/serve/airport/xinghua" target="_blank" rel="sponsored noreferrer" aria-label="访问杏花云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/xinghua) · **最低月付：¥3 · 200GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/xinghua" target="_blank" rel="sponsored noreferrer" aria-label="访问杏花云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/xinghua) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-xinghua)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-xinghua)
+**最低月付：¥3 · 200GB/月** · 通用订阅：✅ · 按量包：✅
 
 杏花云使用 VLESS 协议并支持通用订阅，提供按月分配流量的周期套餐与 365 天有效的一次性流量包，设备数按档位限制。
 
@@ -971,9 +970,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 环球梯(HuanQiu)
 
-<a href="https://eoht.net/serve/airport/huanqiu" target="_blank" rel="sponsored noreferrer" aria-label="访问环球梯官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/huanqiu) · **最低月付：¥22 · 120GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/huanqiu" target="_blank" rel="sponsored noreferrer" aria-label="访问环球梯官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/huanqiu) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-huanqiu)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-huanqiu)
+**最低月付：¥22 · 120GB/月** · 通用订阅：✅ · 按量包：✅
 
 环球梯采用 VLESS 协议与纯专线架构，支持通用订阅，提供按月重置的周期套餐及 365 天有效的固定总流量按量包。
 
@@ -1001,9 +1000,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 灵动云(LingDongYun)
 
-<a href="https://eoht.net/serve/airport/lingdongyun" target="_blank" rel="sponsored noreferrer" aria-label="访问灵动云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/lingdongyun) · **最低月付：¥20 · 100GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/lingdongyun" target="_blank" rel="sponsored noreferrer" aria-label="访问灵动云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/lingdongyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-lingdongyun)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-lingdongyun)
+**最低月付：¥20 · 100GB/月** · 通用订阅：✅ · 按量包：✅
 
 灵动云提供专用客户端，常规套餐标注 BGP 与 SS 协议、穿云标注 IPLC，全部 1 倍率，通用订阅需联系客服获取。
 
@@ -1039,9 +1038,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### 隐云(YinYun)
 
-<a href="https://eoht.net/serve/airport/yinyun" target="_blank" rel="sponsored noreferrer" aria-label="访问隐云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yinyun) · **最低月付：¥29 · 150GB/月** · 通用订阅：✅ · 按量包：❌ · 首次需季付 ¥81.76 · 专属客户端同价不限流量 · <a id="yinyun-client-vs-subscription-features" href="https://eoht.net/serve/airport/yinyun#yinyun-client-vs-subscription-features">客户端与通用订阅功能对比</a>
+<a href="https://eoht.net/serve/airport/yinyun" target="_blank" rel="sponsored noreferrer" aria-label="访问隐云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yinyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yinyun)
 
-暂未收录优惠码。
+**最低月付：¥29 · 150GB/月** · 通用订阅：✅ · 按量包：❌ · 首次需季付 ¥81.76 · 专属客户端同价不限流量 · <a id="yinyun-client-vs-subscription-features" href="https://eoht.net/serve/airport/yinyun#yinyun-client-vs-subscription-features">客户端与通用订阅功能对比</a> · 暂未收录优惠码
 
 隐云提供 IPLC / IEPL / BGP 线路及专属客户端和通用订阅两种模式，轻量版首次需季付，独立节点须搭配有效主套餐。
 
@@ -1076,9 +1075,9 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 ### SSLAR
 
-<a href="https://eoht.net/serve/airport/sslar" target="_blank" rel="sponsored noreferrer" aria-label="访问SSLAR官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/sslar) · **最低月付：¥17 · 100GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/sslar" target="_blank" rel="sponsored noreferrer" aria-label="访问SSLAR官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/sslar) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-sslar)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-sslar)
+**最低月付：¥17 · 100GB/月** · 通用订阅：✅ · 按量包：❌
 
 SSLAR 提供 **2.5 Gbps 带宽**，采用 IEPL 专线与 BGP 中转，支持 Shadowsocks / VLESS 协议，并提供 Windows、macOS 和 Android 专属客户端。
 
@@ -1096,9 +1095,9 @@ SSLAR 提供 **2.5 Gbps 带宽**，采用 IEPL 专线与 BGP 中转，支持 Sha
 
 ### 唯兔云(WeiTuYun)
 
-<a href="https://eoht.net/serve/airport/weitu" target="_blank" rel="sponsored noreferrer" aria-label="访问唯兔云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/weitu) · **最低月付：¥14.90 · 100GB/月** · 通用订阅：✅ · 按量包：✅ · 仅指定节日开放 · 常规月付 ¥19.90 起
+<a href="https://eoht.net/serve/airport/weitu" target="_blank" rel="sponsored noreferrer" aria-label="访问唯兔云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/weitu) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-weitu)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-weitu)
+**最低月付：¥14.90 · 100GB/月** · 通用订阅：✅ · 按量包：✅ · 仅指定节日开放 · 常规月付 ¥19.90 起
 
 唯兔云提供 **6 Gbps 带宽**、IPLC 与 IEPL 套餐、VLESS 通用订阅和不限时流量包，均按 1 倍率计费，节日限时套餐仅在指定节日开放购买。
 
@@ -1130,9 +1129,9 @@ SSLAR 提供 **2.5 Gbps 带宽**，采用 IEPL 专线与 BGP 中转，支持 Sha
 
 ### 全球云(QuanQiuYun)
 
-<a href="https://eoht.net/serve/airport/quanqiuyun" target="_blank" rel="sponsored noreferrer" aria-label="访问全球云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/quanqiuyun) · **最低月付：¥20 · 120GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/quanqiuyun" target="_blank" rel="sponsored noreferrer" aria-label="访问全球云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/quanqiuyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-quanqiuyun)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-quanqiuyun)
+**最低月付：¥20 · 120GB/月** · 通用订阅：✅ · 按量包：✅
 
 全球云提供 **6 Gbps 带宽**，采用 Shadowsocks 协议，服务介绍列有 IPLC、IEPL 专线与 BGP 三网优化，提供周期套餐、不限时流量包和独享节点。
 
@@ -1170,19 +1169,20 @@ SSLAR 提供 **2.5 Gbps 带宽**，采用 IEPL 专线与 BGP 中转，支持 Sha
 
 ### Echo
 
-<a href="https://eoht.net/serve/airport/echo" target="_blank" rel="sponsored noreferrer" aria-label="访问Echo官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/echo) · **最低月付：¥10 · 80GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/echo" target="_blank" rel="sponsored noreferrer" aria-label="访问Echo官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/echo) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-echo)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-echo)
+**最低月付：¥16 · 80GB/月** · 通用订阅：✅ · 按量包：❌
 
-Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供多档月度流量套餐及 5GB、3 小时试用。
+Echo 提供四档专线套餐，每月流量从 80GB 到 1500GB，不设节点倍率。注册可试用 5GB，有效期 3 小时。
 
-|    套餐类型    |  流量/月  | 月付 | 季付 | 年付 |                                                    套餐购买                                                     |
-|:--------------:|:---------:|:----:|:----:|:----:|:---------------------------------------------------------------------------------------------------------------:|
-|    **Lite**    |  **80G**  | ¥10  | ¥27  | ¥96  | [立即购买](https://eoht.net/serve/airport/echo) |
-|   **Basic**    |  **80G**  | ¥13  | ¥35  | ¥124 | [立即购买](https://eoht.net/serve/airport/echo) |
-|  **Standard**  | **150G**  | ¥19  | ¥51  | ¥182 | [立即购买](https://eoht.net/serve/airport/echo) |
-|  **Premium**   | **300G**  | ¥36  | ¥97  | ¥345 | [立即购买](https://eoht.net/serve/airport/echo) |
-| **Enterprise** | **1500G** | ¥180 |  -   |  -   | [立即购买](https://eoht.net/serve/airport/echo) |
+| 套餐 | 每月流量 | 标称速率上限 | 月付 | 季付 | 年付 | 套餐购买 |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Basic** | **80GB** | 1 Gbps | ¥16 | ¥45 | ¥163 | [立即购买](https://eoht.net/serve/airport/echo) |
+| **Standard** | **150GB** | 2.5 Gbps | ¥24 | ¥68 | ¥244 | [立即购买](https://eoht.net/serve/airport/echo) |
+| **Premium** | **300GB** | 4 Gbps | ¥48 | ¥136 | ¥489 | [立即购买](https://eoht.net/serve/airport/echo) |
+| **Enterprise** | **1500GB** | 10 Gbps | ¥200 | — | — | [立即购买](https://eoht.net/serve/airport/echo) |
+
+Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年付，Basic 可三年付。以上周期的价格可在购买时选择对应周期查看。Enterprise 仅支持月付。
 
 [独立仓库 Echo](https://github.com/vpnshow/Echo)
 
@@ -1194,9 +1194,9 @@ Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供
 
 ### 可信云(KeXin)
 
-<a href="https://eoht.net/serve/airport/kexin" target="_blank" rel="sponsored noreferrer" aria-label="访问可信云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/kexin) · **最低月付：¥15 · 60GB/月** · 通用订阅：✅ · 按量包：❌
+<a href="https://eoht.net/serve/airport/kexin" target="_blank" rel="sponsored noreferrer" aria-label="访问可信云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/kexin) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-kexin)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-kexin)
+**最低月付：¥15 · 60GB/月** · 通用订阅：✅ · 按量包：❌
 
 可信云提供 **6 Gbps 带宽**，主打全 IEPL 专线与多地区节点，提供月付、年付小包，以及每月 150GB 至 1.2TB 的常规套餐。
 
@@ -1219,9 +1219,9 @@ Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供
 
 ### 鲤云(LiYun)
 
-<a href="https://eoht.net/serve/airport/liyun" target="_blank" rel="sponsored noreferrer" aria-label="访问鲤云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/liyun) · **最低月付：¥7 · 50GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/liyun" target="_blank" rel="sponsored noreferrer" aria-label="访问鲤云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/liyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-liyun)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-liyun)
+**最低月付：¥7 · 50GB/月** · 通用订阅：✅ · 按量包：✅
 
 鲤云采用海外中转节点与 VLESS 协议，支持通用订阅，提供按月重置的周期套餐及 100GB 不限时流量包。
 
@@ -1249,9 +1249,9 @@ Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供
 
 ### 锦云(JinYun)
 
-<a href="https://eoht.net/serve/airport/jinyun" target="_blank" rel="sponsored noreferrer" aria-label="访问锦云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/jinyun) · **最低月付：¥6 · 50GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/jinyun" target="_blank" rel="sponsored noreferrer" aria-label="访问锦云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/jinyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-jinyun)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-jinyun)
+**最低月付：¥6 · 50GB/月** · 通用订阅：✅ · 按量包：✅
 
 锦云采用海外中转节点与 VLESS 协议，提供普通版、三网优化高端线路 Pro 套餐及 100GB 不限时流量包。
 
@@ -1288,9 +1288,9 @@ Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供
 
 ### 秒秒云(MiaoMiao)
 
-<a href="https://eoht.net/serve/airport/miaomiao" target="_blank" rel="sponsored noreferrer" aria-label="访问秒秒云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/miaomiao) · **最低月付：¥14 · 128GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/miaomiao" target="_blank" rel="sponsored noreferrer" aria-label="访问秒秒云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/miaomiao) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-miaomiao)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-miaomiao)
+**最低月付：¥14 · 128GB/月** · 通用订阅：✅ · 按量包：✅
 
 秒秒云提供中转节点与通用订阅，套餐涵盖周期特惠、常规与 max 档位、不限时流量包及不可复购的 10GB 付费试用。
 
@@ -1333,9 +1333,9 @@ Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供
 
 ### 山水云(SSY)
 
-<a href="https://eoht.net/serve/airport/ssy" target="_blank" rel="sponsored noreferrer" aria-label="访问山水云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/ssy) · **最低月付：¥15 · 100GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/ssy" target="_blank" rel="sponsored noreferrer" aria-label="访问山水云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/ssy) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-ssy)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-ssy)
+**最低月付：¥15 · 100GB/月** · 通用订阅：✅ · 按量包：✅
 
 山水云普通套餐使用中转与直连节点，Pro 和付费试用标注三网优化高端线路，另有普通与 Pro 两档不限时流量包。
 
@@ -1388,9 +1388,9 @@ Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供
 
 ### 熊猫云(XiongMao)
 
-<a href="https://eoht.net/serve/airport/xiongmao" target="_blank" rel="sponsored noreferrer" aria-label="访问熊猫云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/xiongmao) · **最低月付：¥6 · 300GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/xiongmao" target="_blank" rel="sponsored noreferrer" aria-label="访问熊猫云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/xiongmao) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-xiongmao)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-xiongmao)
+**最低月付：¥6 · 300GB/月** · 通用订阅：✅ · 按量包：✅
 
 熊猫云主打三网优化线路，支持通用订阅与 1 倍率计费，提供按月重置套餐及有效期 365 天的一次性流量包。
 
@@ -1418,9 +1418,9 @@ Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供
 
 ### 极速云(JiSu)
 
-<a href="https://eoht.net/serve/airport/jisu" target="_blank" rel="sponsored noreferrer" aria-label="访问极速云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/jisu) · **最低月付：¥8.90 · 100GB/月** · 通用订阅：✅ · 按量包：✅ · 仅新人体验，不可续费 · 10 倍率，折合约 10GB 用量
+<a href="https://eoht.net/serve/airport/jisu" target="_blank" rel="sponsored noreferrer" aria-label="访问极速云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/jisu) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-jisu)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-jisu)
+**最低月付：¥8.90 · 100GB/月** · 通用订阅：✅ · 按量包：✅ · 仅新人体验，不可续费 · 10 倍率，折合约 10GB 用量
 
 极速云主打 CN2 GIA、AS9929/10099 与 CMIN2 三网优化线路，全部套餐按 10 倍率扣量，标称 1000GB 折合约 100GB 用量。
 
@@ -1464,9 +1464,9 @@ Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供
 
 ### 安迪云(AnDy)
 
-<a href="https://eoht.net/serve/airport/andy" target="_blank" rel="sponsored noreferrer" aria-label="访问安迪云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/andy) · **最低月付：¥5 · 100GB/月** · 通用订阅：✅ · 按量包：✅
+<a href="https://eoht.net/serve/airport/andy" target="_blank" rel="sponsored noreferrer" aria-label="访问安迪云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/andy) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-andy)
 
-[查看本机场优惠](https://github.com/vpnshow/airport-coupons#coupon-andy)
+**最低月付：¥5 · 100GB/月** · 通用订阅：✅ · 按量包：✅
 
 安迪云使用 VLESS 协议与通用订阅，各档线路相同，按流量、设备数和速率区分，复购一次性套餐会重置剩余流量。
 
@@ -1648,9 +1648,9 @@ Echo 采用专线中转和多服务器负载均衡，不设节点倍率，提供
 
 ### 想使用专用客户端或通用订阅
 
-希望使用服务方提供的客户端，可以比较[Sogo云](https://eoht.net/serve/airport/sogo)、[一翻云(1fly)](https://eoht.net/serve/airport/1fly)、[闪跃(FlashLeap)](https://eoht.net/serve/airport/flashleap)、[梯子云(LadderCloud)](https://eoht.net/serve/airport/laddercloud)、[灵动云(LingDongYun)](https://eoht.net/serve/airport/lingdongyun)和[隐云(YinYun)](https://eoht.net/serve/airport/yinyun)的客户端模式；需要导入 Clash、Shadowrocket 等工具时，则应在详情页确认是否提供通用订阅以及支持的协议。
+**提供专用客户端的机场**有[闪电鼠](https://eoht.net/serve/airport/shandian)、[神行云](https://eoht.net/serve/airport/shenxing)、[Sogo云](https://eoht.net/serve/airport/sogo)、[一翻云](https://eoht.net/serve/airport/1fly)、[飞猫云](https://eoht.net/serve/airport/flycat)、[闪跃](https://eoht.net/serve/airport/flashleap)、[梯子云](https://eoht.net/serve/airport/laddercloud)、[灵动云](https://eoht.net/serve/airport/lingdongyun)、[隐云](https://eoht.net/serve/airport/yinyun)和[SSLAR](https://eoht.net/serve/airport/sslar)。各家支持的系统见对应详情页。
 
-[隐形人(YinXingRen)](https://eoht.net/serve/airport/yinxingren)和[灵动云(LingDongYun)](https://eoht.net/serve/airport/lingdongyun)的通用订阅需联系客服获取，购买前可先确认获取方式与客户端兼容性。
+使用 Clash、Shadowrocket 等第三方客户端时，可联系机场客服获取订阅链接或导入说明。导入前请确认客户端支持对应协议。
 
 <a id="best-vpn-and-affordable-airport-summary"></a>
 
