@@ -29,12 +29,14 @@
 
 ## 机场套餐对比表
 
+表内机场按本站推荐顺序展示，与[机场卡片](https://github.com/vpnshow/airport-cards#airport-plan-cards)一致。**最低年付（月均）**是最低年付套餐的全年标价除以 12。比较速度和稳定性时，请结合各机场详情中的测速时间、网络环境和结果。
+
 点击**机场名称**可跳到本页介绍，点击**“前往详情”**可查看完整详情。若表格显示不全，手机可左右滑动，电脑可横向滚动查看其余列。
 
 <details>
 <summary>表格说明</summary>
 
-- **最低年付（月均）**按最低年付套餐的全年标价除以 12 计算，未扣除优惠码折扣。金额旁标注每月流量，购买时需一次支付全年费用。
+- **年付价格**未扣除优惠码折扣，金额旁标注每月流量。购买时需一次支付全年费用。
 - **不限时**：✅ 表示提供一次性不限时流量包，❌ 表示暂未提供。这类套餐为固定总流量用完为止，不等于无限流量。
 - **通用订阅**：✅ 表示支持将订阅导入兼容客户端；部分机场或套餐需要联系客服获取通用订阅地址，购买前请在详情页或官网确认。
 
@@ -187,7 +189,7 @@
 
 <a id="stardream-airport-review"></a>
 
-### 星岛梦(StarDream)
+### 星岛梦机场（StarDream）VPN套餐
 
 <a href="https://eoht.net/serve/airport/xdm" target="_blank" rel="sponsored noreferrer" aria-label="访问星岛梦官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/xdm) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-xdm)
 
@@ -215,7 +217,7 @@
 
 <a id="shandian-airport-review"></a>
 
-### 闪电鼠(ShanDian)
+### 闪电鼠机场（ShanDian）VPN套餐
 
 <a href="https://eoht.net/serve/airport/shandian" target="_blank" rel="sponsored noreferrer" aria-label="访问闪电鼠官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/shandian) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-shandian)
 
@@ -236,7 +238,7 @@
 
 <a id="yunjiexian-airport-review"></a>
 
-### 云界线(YunJieXian)
+### 云界线机场（YunJieXian）VPN套餐
 
 <a href="https://eoht.net/serve/airport/yunjiexian" target="_blank" rel="sponsored noreferrer" aria-label="访问云界线官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yunjiexian) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yunjiexian)
 
@@ -266,7 +268,7 @@
 
 <a id="shenxing-airport-review"></a>
 
-### 神行云(ShenXingYun)
+### 神行云机场（ShenXingYun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/shenxing" target="_blank" rel="sponsored noreferrer" aria-label="访问神行云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/shenxing) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-shenxing)
 
@@ -289,7 +291,7 @@
 
 <a id="sogo-airport-review"></a>
 
-### Sogo云
+### Sogo云机场VPN套餐
 
 <a href="https://eoht.net/serve/airport/sogo" target="_blank" rel="sponsored noreferrer" aria-label="访问Sogo云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/sogo) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-sogo)
 
@@ -320,7 +322,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="2mao-airport-review"></a>
 
-### 二猫云(2mao)
+### 二猫云机场（2mao）VPN套餐
 
 <a href="https://eoht.net/serve/airport/2mao" target="_blank" rel="sponsored noreferrer" aria-label="访问二猫云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/2mao) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-2mao)
 
@@ -345,7 +347,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="yuzhou-airport-review"></a>
 
-### 宇宙云(YuZhou)
+### 宇宙云机场（YuZhou）VPN套餐
 
 <a href="https://eoht.net/serve/airport/yuzhou" target="_blank" rel="sponsored noreferrer" aria-label="访问宇宙云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yuzhou) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yuzhou)
 
@@ -370,7 +372,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="1fly-airport-review"></a>
 
-### 一翻云(1fly)
+### 一翻云机场（1fly）VPN套餐
 
 <a href="https://eoht.net/serve/airport/1fly" target="_blank" rel="sponsored noreferrer" aria-label="访问一翻云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/1fly) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-1fly)
 
@@ -394,7 +396,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="edgenova-airport-review"></a>
 
-### 边缘节点(EdgeNova)
+### 边缘节点机场（EdgeNova）VPN套餐
 
 <a href="https://eoht.net/serve/airport/edgenova" target="_blank" rel="sponsored noreferrer" aria-label="访问边缘节点官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/edgenova) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-edgenova)
 
@@ -429,7 +431,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="spiritcat-airport-review"></a>
 
-### 灵猫网络(SpiritCat)
+### 灵猫网络机场（SpiritCat）VPN套餐
 
 <a href="https://eoht.net/serve/airport/spiritcat" target="_blank" rel="sponsored noreferrer" aria-label="访问灵猫网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/spiritcat) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-spiritcat)
 
@@ -460,7 +462,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="kuaili-airport-review"></a>
 
-### 快狸(KuaiLi)
+### 快狸机场（KuaiLi）VPN套餐
 
 <a href="https://eoht.net/serve/airport/kuaili" target="_blank" rel="sponsored noreferrer" aria-label="访问快狸官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/kuaili) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-kuaili)
 
@@ -483,7 +485,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="twilight-airport-review"></a>
 
-### 暮光网络(TwiLight)
+### 暮光网络机场（TwiLight）VPN套餐
 
 <a href="https://eoht.net/serve/airport/twilight" target="_blank" rel="sponsored noreferrer" aria-label="访问暮光网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/twilight) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-twilight)
 
@@ -519,7 +521,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="breeze-airport-review"></a>
 
-### 微风网络(Breeze)
+### 微风网络机场（Breeze）VPN套餐
 
 <a href="https://eoht.net/serve/airport/breeze" target="_blank" rel="sponsored noreferrer" aria-label="访问微风网络官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/breeze) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-breeze)
 
@@ -547,7 +549,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="flycat-airport-review"></a>
 
-### 飞猫云(FlyCat)
+### 飞猫云机场（FlyCat）VPN套餐
 
 <a href="https://eoht.net/serve/airport/flycat" target="_blank" rel="sponsored noreferrer" aria-label="访问飞猫云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/flycat) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-flycat)
 
@@ -583,7 +585,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="lightspeed-airport-review"></a>
 
-### 光速云(LightSpeed)
+### 光速云机场（LightSpeed）VPN套餐
 
 <a href="https://eoht.net/serve/airport/lightspeed" target="_blank" rel="sponsored noreferrer" aria-label="访问光速云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/lightspeed) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-lightspeed)
 
@@ -611,7 +613,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="sujie-airport-review"></a>
 
-### 速界(SuJie)
+### 速界机场（SuJie）VPN套餐
 
 <a href="https://eoht.net/serve/airport/sujie" target="_blank" rel="sponsored noreferrer" aria-label="访问速界官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/sujie) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-sujie)
 
@@ -636,7 +638,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="keda-airport-review"></a>
 
-### 可达(KeDa)
+### 可达机场（KeDa）VPN套餐
 
 <a href="https://eoht.net/serve/airport/keda" target="_blank" rel="sponsored noreferrer" aria-label="访问可达官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/keda) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-keda)
 
@@ -658,7 +660,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="firefly-airport-review"></a>
 
-### 飞为(Firefly)
+### 飞为机场（Firefly）VPN套餐
 
 <a href="https://eoht.net/serve/airport/firefly" target="_blank" rel="sponsored noreferrer" aria-label="访问飞为官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/firefly) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-firefly)
 
@@ -686,7 +688,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="flashleap-airport-review"></a>
 
-### 闪跃(FlashLeap)
+### 闪跃机场（FlashLeap）VPN套餐
 
 <a href="https://eoht.net/serve/airport/flashleap" target="_blank" rel="sponsored noreferrer" aria-label="访问闪跃官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/flashleap) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-flashleap)
 
@@ -710,7 +712,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="wuyou-airport-review"></a>
 
-### 无忧链接(WuYou)
+### 无忧链接机场（WuYou）VPN套餐
 
 <a href="https://eoht.net/serve/airport/wuyou" target="_blank" rel="sponsored noreferrer" aria-label="访问无忧链接官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/wuyou) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-wuyou)
 
@@ -735,7 +737,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="yinxingren-airport-review"></a>
 
-### 隐形人(YinXingRen)
+### 隐形人机场（YinXingRen）VPN套餐
 
 <a href="https://eoht.net/serve/airport/yinxingren" target="_blank" rel="sponsored noreferrer" aria-label="访问隐形人官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yinxingren) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yinxingren)
 
@@ -760,7 +762,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="laddercloud-airport-review"></a>
 
-### 梯子云(LadderCloud)
+### 梯子云机场（LadderCloud）VPN套餐
 
 <a href="https://eoht.net/serve/airport/laddercloud" target="_blank" rel="sponsored noreferrer" aria-label="访问梯子云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/laddercloud) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-laddercloud)
 
@@ -785,7 +787,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="9yun-airport-review"></a>
 
-### 九云机场(9Yun)
+### 九云机场（9Yun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/9yun" target="_blank" rel="sponsored noreferrer" aria-label="访问九云机场官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/9yun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-9yun)
 
@@ -826,7 +828,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="baoyun-airport-review"></a>
 
-### 宝云(BaoYun)
+### 宝云机场（BaoYun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/baoyun" target="_blank" rel="sponsored noreferrer" aria-label="访问宝云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/baoyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-baoyun)
 
@@ -859,7 +861,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="u1s1-airport-review"></a>
 
-### 有一说一(U1S1)
+### 有一说一机场（U1S1）VPN套餐
 
 <a href="https://eoht.net/serve/airport/u1s1" target="_blank" rel="sponsored noreferrer" aria-label="访问有一说一官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/u1s1) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-u1s1)
 
@@ -887,7 +889,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="yuntu-airport-review"></a>
 
-### 云图机场(YunTu)
+### 云图机场（YunTu）VPN套餐
 
 <a href="https://eoht.net/serve/airport/yuntu" target="_blank" rel="sponsored noreferrer" aria-label="访问云图机场官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yuntu) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yuntu)
 
@@ -916,7 +918,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="liulianyun-airport-review"></a>
 
-### 榴莲云(LiuLianYun)
+### 榴莲云机场（LiuLianYun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/liulianyun" target="_blank" rel="sponsored noreferrer" aria-label="访问榴莲云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/liulianyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-liulianyun)
 
@@ -938,7 +940,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="xinghua-airport-review"></a>
 
-### 杏花云(XingHua)
+### 杏花云机场（XingHua）VPN套餐
 
 <a href="https://eoht.net/serve/airport/xinghua" target="_blank" rel="sponsored noreferrer" aria-label="访问杏花云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/xinghua) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-xinghua)
 
@@ -968,7 +970,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="huanqiu-airport-review"></a>
 
-### 环球梯(HuanQiu)
+### 环球梯机场（HuanQiu）VPN套餐
 
 <a href="https://eoht.net/serve/airport/huanqiu" target="_blank" rel="sponsored noreferrer" aria-label="访问环球梯官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/huanqiu) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-huanqiu)
 
@@ -998,7 +1000,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="lingdongyun-airport-review"></a>
 
-### 灵动云(LingDongYun)
+### 灵动云机场（LingDongYun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/lingdongyun" target="_blank" rel="sponsored noreferrer" aria-label="访问灵动云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/lingdongyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-lingdongyun)
 
@@ -1036,7 +1038,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="yinyun-airport-review"></a>
 
-### 隐云(YinYun)
+### 隐云机场（YinYun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/yinyun" target="_blank" rel="sponsored noreferrer" aria-label="访问隐云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/yinyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-yinyun)
 
@@ -1073,7 +1075,7 @@ Sogo云采用 IPLC 线路和 VLESS 协议，提供自研客户端与通用订阅
 
 <a id="sslar-airport-review"></a>
 
-### SSLAR
+### SSLAR机场VPN套餐
 
 <a href="https://eoht.net/serve/airport/sslar" target="_blank" rel="sponsored noreferrer" aria-label="访问SSLAR官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/sslar) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-sslar)
 
@@ -1093,7 +1095,7 @@ SSLAR 提供 **2.5 Gbps 带宽**，采用 IEPL 专线与 BGP 中转，支持 Sha
 
 <a id="weitu-airport-review"></a>
 
-### 唯兔云(WeiTuYun)
+### 唯兔云机场（WeiTuYun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/weitu" target="_blank" rel="sponsored noreferrer" aria-label="访问唯兔云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/weitu) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-weitu)
 
@@ -1127,7 +1129,7 @@ SSLAR 提供 **2.5 Gbps 带宽**，采用 IEPL 专线与 BGP 中转，支持 Sha
 
 <a id="quanqiuyun-airport-review"></a>
 
-### 全球云(QuanQiuYun)
+### 全球云机场（QuanQiuYun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/quanqiuyun" target="_blank" rel="sponsored noreferrer" aria-label="访问全球云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/quanqiuyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-quanqiuyun)
 
@@ -1167,7 +1169,7 @@ SSLAR 提供 **2.5 Gbps 带宽**，采用 IEPL 专线与 BGP 中转，支持 Sha
 
 <a id="echo-airport-review"></a>
 
-### Echo
+### Echo机场VPN套餐
 
 <a href="https://eoht.net/serve/airport/echo" target="_blank" rel="sponsored noreferrer" aria-label="访问Echo官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/echo) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-echo)
 
@@ -1192,7 +1194,7 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 <a id="kexin-airport-review"></a>
 
-### 可信云(KeXin)
+### 可信云机场（KeXin）VPN套餐
 
 <a href="https://eoht.net/serve/airport/kexin" target="_blank" rel="sponsored noreferrer" aria-label="访问可信云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/kexin) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-kexin)
 
@@ -1217,7 +1219,7 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 <a id="liyun-airport-review"></a>
 
-### 鲤云(LiYun)
+### 鲤云机场（LiYun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/liyun" target="_blank" rel="sponsored noreferrer" aria-label="访问鲤云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/liyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-liyun)
 
@@ -1247,7 +1249,7 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 <a id="jinyun-airport-review"></a>
 
-### 锦云(JinYun)
+### 锦云机场（JinYun）VPN套餐
 
 <a href="https://eoht.net/serve/airport/jinyun" target="_blank" rel="sponsored noreferrer" aria-label="访问锦云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/jinyun) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-jinyun)
 
@@ -1286,7 +1288,7 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 <a id="miaomiao-airport-review"></a>
 
-### 秒秒云(MiaoMiao)
+### 秒秒云机场（MiaoMiao）VPN套餐
 
 <a href="https://eoht.net/serve/airport/miaomiao" target="_blank" rel="sponsored noreferrer" aria-label="访问秒秒云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/miaomiao) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-miaomiao)
 
@@ -1331,7 +1333,7 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 <a id="ssy-airport-review"></a>
 
-### 山水云(SSY)
+### 山水云机场（SSY）VPN套餐
 
 <a href="https://eoht.net/serve/airport/ssy" target="_blank" rel="sponsored noreferrer" aria-label="访问山水云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/ssy) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-ssy)
 
@@ -1386,7 +1388,7 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 <a id="xiongmao-airport-review"></a>
 
-### 熊猫云(XiongMao)
+### 熊猫云机场（XiongMao）VPN套餐
 
 <a href="https://eoht.net/serve/airport/xiongmao" target="_blank" rel="sponsored noreferrer" aria-label="访问熊猫云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/xiongmao) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-xiongmao)
 
@@ -1416,7 +1418,7 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 <a id="jisu-airport-review"></a>
 
-### 极速云(JiSu)
+### 极速云机场（JiSu）VPN套餐
 
 <a href="https://eoht.net/serve/airport/jisu" target="_blank" rel="sponsored noreferrer" aria-label="访问极速云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/jisu) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-jisu)
 
@@ -1462,7 +1464,7 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 <a id="andy-airport-review"></a>
 
-### 安迪云(AnDy)
+### 安迪云机场（AnDy）VPN套餐
 
 <a href="https://eoht.net/serve/airport/andy" target="_blank" rel="sponsored noreferrer" aria-label="访问安迪云官网">官网地址</a> · [完整评测](https://eoht.net/serve/airport/andy) · [机场优惠](https://github.com/vpnshow/airport-coupons#coupon-andy)
 
@@ -1515,10 +1517,10 @@ Basic、Standard 和 Premium 均可半年付。Basic 和 Standard 还可两年�
 
 | 设备系统       | 客户端与教程                                                                                                                                                     |
 |----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Windows        | [Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[v2rayN](https://eoht.net/serve/antiwall/v2rayn)、[FlClash](https://eoht.net/serve/antiwall/flclash)                                         |
-| Android        | [Clash Meta for Android](https://eoht.net/serve/antiwall/clash-meta-for-android)、[NekoBox](https://eoht.net/serve/antiwall/nekobox)、[Surfboard](https://eoht.net/serve/antiwall/surfboard)                     |
-| macOS          | [Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[Clash Party](https://eoht.net/serve/antiwall/clash-party)                                                                   |
-| iPhone 与 iPad | [Shadowrocket](https://eoht.net/serve/antiwall/shadowrocket)、[Clash Mi](https://eoht.net/serve/antiwall/clash-mi)、[Quantumult X](https://eoht.net/serve/antiwall/quantumult-x)、[Egern](https://eoht.net/serve/antiwall/egern) |
+| Windows        | [Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[v2rayN](https://eoht.net/serve/antiwall/v2rayn)、[FlClash](https://eoht.net/serve/antiwall/flclash)、[Stash（Windows 11 x64 早期版）](https://eoht.net/serve/antiwall/stash#stash-download) |
+| Android        | [Clash Meta for Android](https://eoht.net/serve/antiwall/clash-meta-for-android)、[NekoBox](https://eoht.net/serve/antiwall/nekobox)、[Surfboard](https://eoht.net/serve/antiwall/surfboard)、[Stash（抢先体验版）](https://eoht.net/serve/antiwall/stash#stash-download) |
+| macOS          | [Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[Clash Party](https://eoht.net/serve/antiwall/clash-party)、[Loon for Mac（邀请测试）](https://eoht.net/serve/antiwall/loon#loon-download)、[Surge Mac](https://eoht.net/serve/antiwall/surge)、[Stash for Mac](https://eoht.net/serve/antiwall/stash#stash-download) |
+| iPhone 与 iPad | [Shadowrocket](https://eoht.net/serve/antiwall/shadowrocket)、[Clash Mi](https://eoht.net/serve/antiwall/clash-mi)、[Quantumult X](https://eoht.net/serve/antiwall/quantumult-x)、[Egern](https://eoht.net/serve/antiwall/egern)、[Loon](https://eoht.net/serve/antiwall/loon)、[Surge](https://eoht.net/serve/antiwall/surge)、[Stash](https://eoht.net/serve/antiwall/stash) |
 
 还没有确定客户端时，可先查看[翻墙软件与科学上网客户端教程汇总](https://eoht.net/serve/antiwall/summary)，再按自己的设备和机场支持情况选择。
 
